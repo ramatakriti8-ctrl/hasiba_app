@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Access control",
+    "viewport": "desktop",
+    "covers": ["anonymous access", "login", "help", "theme"],
+    "steps": [
+      "Open help and verify no demo codes are present",
+      "Toggle theme and choose مشرفة",
+      "Enter invalid name and code and submit",
+      "Reload"
+    ],
+    "expected": "Login stays visible with saved theme and no roster access",
+    "description": "Login stays visible with saved theme and no roster access",
+    "sanity": true
+  }
+]

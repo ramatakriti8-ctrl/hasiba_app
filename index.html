@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#222722" />
+    <link rel="icon" href="/quran.svg" type="image/svg+xml" />
+    <title>جامع حسيبة | بوابة الحلقة</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <span class="brandicon" data-icon="book"></span><strong>جامع حسيبة</strong
+          ><i></i><small>إدارة حلقات القرآن الكريم</small>
+        </div>
+        <div class="topactions">
+          <button
+            id="theme"
+            class="iconbtn"
+            aria-label="تبديل المظهر"
+            data-icon="sun"
+          ></button
+          ><button id="help" class="help">
+            <span data-icon="help"></span> المساعدة
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="crumb">
+        <span data-icon="home"></span> الرئيسية <b>‹</b>
+        <span id="current">بوابة الدخول</span>
+      </div>
+      <section class="hero">
+        <div class="herotext">
+          <div class="eyebrow">
+            <span class="live"></span> منصة جامع حسيبة التعليمية
+          </div>
+          <h1 id="heroTitle">بوابة الحلقة</h1>
+          <p id="subtitle">مساحتك لمتابعة الحفظ والتسميع في مكان واحد.</p>
+        </div>
+        <img class="heroart" src="/quran.svg" alt="مصحف مفتوح على حامل خشبي" />
+      </section>
+      <div id="view"></div>
+    </main>
+    <footer class="wrap">
+      <span>جامع حسيبة <b>·</b> إدارة حلقات القرآن الكريم</span
+      ><span class="footmark">── ✧ ──</span>
+    </footer>
+    <dialog id="modal">
+      <div id="dialogbody"></div>
+      <button class="secondary" onclick="this.closest('dialog').close()">
+        إغلاق
+      </button>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

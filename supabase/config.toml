@@ -1,0 +1,4 @@
+project_id = "hasiba-standalone"
+
+[functions.hasiba]
+verify_jwt = false
