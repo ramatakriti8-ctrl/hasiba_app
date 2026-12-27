@@ -62,11 +62,11 @@ $("#help").onclick = () =>
   );
 document.body.classList.toggle(
   "dark",
-  localStorage.getItem("mansour-theme") === "dark",
+  localStorage.getItem("hasiba-theme") === "dark",
 );
 $("#theme").onclick = () => {
   localStorage.setItem(
-    "mansour-theme",
+    "hasiba-theme",
     document.body.classList.toggle("dark") ? "dark" : "light",
   );
 };
@@ -114,7 +114,7 @@ function login() {
     icon("arrow") +
     '</button></form></section><aside><section class="about"><div class="abouttitle">' +
     icon("spark") +
-    "<h2>عن جامع المنصور</h2></div>" +
+    "<h2>عن جامع حسيبة</h2></div>" +
     info(
       "book",
       "متابعة الحفظ والتسميع",
@@ -436,7 +436,7 @@ async function downloadBackup(button) {
     });
     const link = document.createElement("a");
     link.download =
-      "جامع-المنصور-" +
+      "جامع-حسيبة-" +
       backup.createdAt.slice(0, 19).replaceAll(":", "-") +
       ".json";
     link.href = URL.createObjectURL(blob);
@@ -457,7 +457,7 @@ function restoreDialog() {
     "استعادة نسخة احتياطية",
     input(
       "backupFile",
-      "ملف جامع المنصور",
+      "ملف جامع حسيبة",
       "file",
       "",
       "required accept='.json,application/json'",
@@ -470,7 +470,7 @@ function restoreDialog() {
         throw Error("تعذّرت قراءة الملف. اختاري نسخة JSON سليمة.");
       }
       if (
-        data?.format !== "mansour-1" ||
+        data?.format !== "hasiba-1" ||
         ![
           data.people,
           data.gifts,
@@ -481,7 +481,7 @@ function restoreDialog() {
         ].every(Array.isArray) ||
         !Number.isFinite(Date.parse(data.createdAt))
       )
-        throw Error("هذا الملف ليس نسخة صالحة لجامع المنصور");
+        throw Error("هذا الملف ليس نسخة صالحة لجامع حسيبة");
       const { photos, ...file } = data;
       const lessons = file.lessons;
       const version = state.version;
